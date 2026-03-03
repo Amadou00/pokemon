@@ -1,0 +1,383 @@
+[00:00:08.791] Server  LOG     ✓ Ready in 8.3s
+[00:00:26.854] Server  LOG     ○ Compiling / ...
+[00:30:52.074] Server  LOG     ✓ Compiled in 36ms
+[00:22:26.759] Server  LOG     Détails du Pokémon 'pikachu' récupérés avec succès
+[00:26:22.649] Server  LOG     Détails du Pokémon 'paras' récupérés avec succès
+[01:10:01.499] Server  LOG     ✓ Compiled in 43ms
+[01:10:54.819] Server  ERROR   ⨯ ./app/page.js:2:1
+Module not found: Can't resolve './pages/listPokemon'
+  1 | import Image from "next/image";
+> 2 | import AllPokemonPage from "./pages/listPokemon";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import "./globals.css";
+  4 |
+  5 | export default function Home() {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[01:10:54.822] Server  ERROR   ⨯ ./app/page.js:2:1
+Module not found: Can't resolve './pages/listPokemon'
+  1 | import Image from "next/image";
+> 2 | import AllPokemonPage from "./pages/listPokemon";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import "./globals.css";
+  4 |
+  5 | export default function Home() {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:41:34.432] Server  ERROR   ⨯ ./app/page.js:2:1
+Module not found: Can't resolve './pages/listPokemon'
+  1 | import Image from "next/image";
+> 2 | import AllPokemonPage from "./pages/listPokemon";
+    | ^
+  3 | import "./globals.css";
+  4 |
+  5 | export default function Home() {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:41:35.404] Browser ERROR   ./app/page.js:2:1
+Module not found: Can't resolve './pages/listPokemon'
+  1 | import Image from "next/image";
+> 2 | import AllPokemonPage from "./pages/listPokemon";
+    | ^
+  3 | import "./globals.css";
+  4 |
+  5 | export default function Home() {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:41:35.404] Browser ERROR   ./app/pages/listPokemon.js
+Cannot read properties of undefined (reading 'updateHash')
+[00:41:35.404] Browser ERROR   ./app/pages/listPokemon.js
+Cannot read properties of undefined (reading 'generate')
+[01:10:59.768] Server  LOG     ✓ Compiled in 53ms
+[01:15:29.194] Server  LOG     ✓ Compiled in 43ms
+[01:16:58.121] Server  LOG     ✓ Compiled in 37ms
+[00:47:38.446] Server  ERROR   Erreur lors de la récupération des Pokémon : TypeError: Failed to parse URL from /api/pokemon?limit=20&offset=0
+[01:17:30.038] Server  LOG     ✓ Compiled in 31ms
+[01:18:43.616] Server  LOG     ✓ Compiled in 309ms
+[21:32:46.626] Server  ERROR   ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\app\page\build-manifest.json'
+[21:32:48.307] Server  ERROR   ⨯ Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:32:53.264] Browser ERROR   uncaughtError: Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:32:56.784] Server  ERROR   ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\app\page\build-manifest.json'
+[21:32:56.876] Server  ERROR   ⨯ Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:32:57.426] Browser ERROR   uncaughtError: Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:33:14.150] Server  ERROR   ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\app\page\build-manifest.json'
+[21:33:14.223] Server  ERROR   ⨯ Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:33:14.768] Browser ERROR   uncaughtError: Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:33:25.900] Server  ERROR   ⨯ Error: ENOENT: no such file or directory, open 'C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\app\page\build-manifest.json'
+[21:33:25.984] Server  ERROR   ⨯ Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:33:26.547] Browser ERROR   uncaughtError: Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\.next\dev\server\pages\_document.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\require.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\load-components.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\utils.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\options.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\build\swc\index.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\node_modules\next\dist\server\lib\start-server.js
+[21:52:04.081] Browser ERROR   uncaughtError: TypeError: setSearchTerm is not a function
+[21:52:05.902] Browser ERROR   uncaughtError: TypeError: setSearchTerm is not a function
+[21:52:48.400] Browser ERROR   A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[21:58:12.595] Browser ERROR   ./app/pages/AllPokemon.js
+Error:   × Unexpected token. Did you mean `{'>'}` or `&gt;`?
+    ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pages\AllPokemon.js:63:1]
+ 60 │         <div className="flex flex-wrap justify-center">
+ 61 │           {filteredPokemons.map((pokemon) => (
+ 62 │             <Link href={"/pokemon/" + pokemon.name} key={pokemon.id} className="block no-underline text-inherit">
+ 63 │ >
+    · ▲
+ 64 │               <CardPokemon pokemon={pokemon} />
+ 65 │             </Link>
+ 65 │           ))}
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pages/AllPokemon.js
+./app/page.js
+[21:58:13.551] Server  ERROR   ⨯ ./app/pages/AllPokemon.js
+Error:   × Unexpected token. Did you mean `{'>'}` or `&gt;`?
+    ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pages\AllPokemon.js:63:1]
+ 60 │         <div className="flex flex-wrap justify-center">
+ 61 │           {filteredPokemons.map((pokemon) => (
+ 62 │             <Link href={"/pokemon/" + pokemon.name} key={pokemon.id} className="block no-underline text-inherit">
+ 63 │ >
+    · ▲
+ 64 │               <CardPokemon pokemon={pokemon} />
+ 65 │             </Link>
+ 65 │           ))}
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pages/AllPokemon.js
+./app/page.js
+[21:58:14.815] Browser ERROR   ./app/pages/AllPokemon.js
+Error:   × Unexpected token. Did you mean `{'>'}` or `&gt;`?
+    ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pages\AllPokemon.js:63:1]
+ 60 │         <div className="flex flex-wrap justify-center">
+ 61 │           {filteredPokemons.map((pokemon) => (
+ 62 │             <Link href={"/pokemon/" + pokemon.name} key={pokemon.id} className="block no-underline text-inherit">
+ 63 │ >
+    · ▲
+ 64 │               <CardPokemon pokemon={pokemon} />
+ 65 │             </Link>
+ 65 │           ))}
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pages/AllPokemon.js
+./app/page.js
+[21:58:14.837] Server  ERROR   ⨯ ./app/pages/AllPokemon.js
+Error:   × Unexpected token. Did you mean `{'>'}` or `&gt;`?
+    ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pages\AllPokemon.js:63:1]
+ 60 │         <div className="flex flex-wrap justify-center">
+ 61 │           {filteredPokemons.map((pokemon) => (
+ 62 │             <Link href={"/pokemon/" + pokemon.name} key={pokemon.id} className="block no-underline text-inherit">
+ 63 │ >
+    · ▲
+ 64 │               <CardPokemon pokemon={pokemon} />
+ 65 │             </Link>
+ 65 │           ))}
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pages/AllPokemon.js
+./app/page.js
+[21:58:15.485] Browser ERROR   uncaughtError: ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error:   × Unexpected token. Did you mean `{'>'}` or `&gt;`?
+    ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pages\AllPokemon.js:63:1]
+ 60 │         <div className="flex flex-wrap justify-center">
+ 61 │           {filteredPokemons.map((pokemon) => (
+ 62 │             <Link href={"/pokemon/" + pokemon.name} key={pokemon.id} className="block no-underline text-inherit">
+ 63 │ >
+    · ▲
+ 64 │               <CardPokemon pokemon={pokemon} />
+ 65 │             </Link>
+ 65 │           ))}
+    ╰────
+
+
+Caused by:
+    Syntax Error
+[21:58:15.919] Browser ERROR   ./app/pages/AllPokemon.js
+Error:   × Unexpected token. Did you mean `{'>'}` or `&gt;`?
+    ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pages\AllPokemon.js:63:1]
+ 60 │         <div className="flex flex-wrap justify-center">
+ 61 │           {filteredPokemons.map((pokemon) => (
+ 62 │             <Link href={"/pokemon/" + pokemon.name} key={pokemon.id} className="block no-underline text-inherit">
+ 63 │ >
+    · ▲
+ 64 │               <CardPokemon pokemon={pokemon} />
+ 65 │             </Link>
+ 65 │           ))}
+    ╰────
+
+Caused by:
+    Syntax Error
+[21:58:16.596] Server  LOG     ○ Compiling /_error ...
+[22:27:44.075] Server  LOG     ✓ Compiled in 48ms
+[22:00:20.030] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `AllPokemonPage`. 
+[22:03:55.343] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `AllPokemonPage`. 
+[22:04:38.495] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `AllPokemonPage`. 
+[22:53:02.670] Server  LOG     ✓ Compiled in 87ms
+[22:24:13.501] Server  WARN    ⚠ Fast Refresh had to perform a full reload when mon\\pokemonreact\\app\\components\\Navbar.js","ids":["default"]}, mon\\pokemonreact\\node_modules\\next\\dist\\client\\app-dir\\link.js","ids":[]} changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[22:39:48.650] Server  ERROR   ⨯ ./app/pokemon/[name]/page.js
+Error:   × Expected '</', got 'jsx text'
+     ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pokemon\[name]\page.js:142:1]
+ 139 │                 </div>
+ 140 │               </div>
+ 141 │             </section>
+ 142 │ ╭─▶         </div>
+ 143 │ ╰─▶       </main>
+ 144 │         </div>
+ 145 │       );
+ 145 │     }
+     ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pokemon/[name]/page.js
+[22:39:49.364] Server  ERROR   ⨯ ./app/pokemon/[name]/page.js
+Error:   × Expected '</', got 'jsx text'
+     ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pokemon\[name]\page.js:142:1]
+ 139 │                 </div>
+ 140 │               </div>
+ 141 │             </section>
+ 142 │ ╭─▶         </div>
+ 143 │ ╰─▶       </main>
+ 144 │         </div>
+ 145 │       );
+ 145 │     }
+     ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pokemon/[name]/page.js
+[22:39:49.419] Browser ERROR   ./app/pokemon/[name]/page.js
+Error:   × Expected '</', got 'jsx text'
+     ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pokemon\[name]\page.js:142:1]
+ 139 │                 </div>
+ 140 │               </div>
+ 141 │             </section>
+ 142 │ ╭─▶         </div>
+ 143 │ ╰─▶       </main>
+ 144 │         </div>
+ 145 │       );
+ 145 │     }
+     ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pokemon/[name]/page.js
+[22:39:49.419] Browser ERROR   ./app/pokemon/[name]/page.js
+Error:   × Expected '</', got 'jsx text'
+     ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pokemon\[name]\page.js:142:1]
+ 139 │                 </div>
+ 140 │               </div>
+ 141 │             </section>
+ 142 │ ╭─▶         </div>
+ 143 │ ╰─▶       </main>
+ 144 │         </div>
+ 145 │       );
+ 145 │     }
+     ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/pokemon/[name]/page.js
+[22:39:50.014] Browser ERROR   uncaughtError: ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error:   × Expected '</', got 'jsx text'
+     ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pokemon\[name]\page.js:142:1]
+ 139 │                 </div>
+ 140 │               </div>
+ 141 │             </section>
+ 142 │ ╭─▶         </div>
+ 143 │ ╰─▶       </main>
+ 144 │         </div>
+ 145 │       );
+ 145 │     }
+     ╰────
+
+
+Caused by:
+    Syntax Error
+[22:39:50.594] Browser ERROR   ./app/pokemon/[name]/page.js
+Error:   × Expected '</', got 'jsx text'
+     ╭─[C:\Users\Latitude 7400\Documents\code\pokemon\pokemonreact\app\pokemon\[name]\page.js:142:1]
+ 139 │                 </div>
+ 140 │               </div>
+ 141 │             </section>
+ 142 │ ╭─▶         </div>
+ 143 │ ╰─▶       </main>
+ 144 │         </div>
+ 145 │       );
+ 145 │     }
+     ╰────
+
+Caused by:
+    Syntax Error
+[22:39:51.710] Server  LOG     ○ Compiling /_error ...
